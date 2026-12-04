@@ -4,7 +4,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Verification</title>
 
     <!-- Favicon -->
@@ -268,6 +268,48 @@
                 font-size: 13px;
             }
         }
+        /* Desktop-style layout, scaled to fit phone screens */
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Keep the desktop layout proportions on phones */
+@media (max-width: 768px) {
+  .page-wrapper {
+    width: 100%;
+    max-width: none;
+    padding: 8px;
+  }
+
+  .page-wrapper table {
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .page-wrapper img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .page-wrapper * {
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+  }
+}
     </style>
 </head>
 
