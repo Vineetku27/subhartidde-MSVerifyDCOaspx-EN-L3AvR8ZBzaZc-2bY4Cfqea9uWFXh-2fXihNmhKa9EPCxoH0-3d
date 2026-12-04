@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,11 +6,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Verification</title>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/png" href="logo.png">
 
     <style>
         * {
             box-sizing: border-box;
+        }
+
+        html {
+            width: 100%;
+            -webkit-text-size-adjust: 100%;
         }
 
         body {
@@ -20,14 +28,16 @@
             font-family: Arial, sans-serif;
         }
 
+        /* Main page */
         .page {
             width: 100%;
-            max-width: 520px;
+            max-width: 650px;
             margin: 0 auto;
-            padding: 18px 22px 10px;
+            padding: 18px 28px 12px;
             border: 4px dashed #34383b;
         }
 
+        /* Demo label */
         .demo {
             text-align: center;
             font-size: 10px;
@@ -45,50 +55,60 @@
             margin: 0 auto 12px;
         }
 
+        /* University header */
         .header {
             text-align: center;
             font-family: "Times New Roman", serif;
         }
 
         .header h1 {
-            font-size: 24px;
-            line-height: 1.45;
+            font-size: 25px;
+            line-height: 1.4;
             margin: 0 0 8px;
         }
 
         .header p {
-            font-size: 11px;
+            font-size: 12px;
             line-height: 1.5;
             margin: 5px 0;
         }
 
+        .university-note {
+            font-size: 11px;
+            line-height: 1.4;
+            text-align: center;
+            white-space: normal;
+            overflow-wrap: break-word;
+        }
+
         .header h3 {
-            font-size: 13px;
+            font-size: 14px;
             margin: 8px 0;
         }
 
         .header .centre {
-            font-size: 12px;
+            font-size: 13px;
             font-weight: bold;
         }
 
         /* Student details */
         .student-details {
             width: 88%;
-            max-width: 350px;
+            max-width: 430px;
             margin: 27px auto 0;
-            font-size: 16px;
+            font-size: 17px;
             line-height: 1.5;
         }
 
         .detail-row {
             display: grid;
-            grid-template-columns: 95px 1fr;
-            margin-bottom: 2px;
+            grid-template-columns: 105px minmax(0, 1fr);
+            margin-bottom: 3px;
         }
 
         .detail-label,
         .detail-value {
+            min-width: 0;
             overflow-wrap: anywhere;
         }
 
@@ -105,6 +125,7 @@
             display: inline-block;
         }
 
+        /* Original notice */
         .notice {
             text-align: center;
             font-family: "Times New Roman", serif;
@@ -113,31 +134,134 @@
             margin-top: 8px;
         }
 
-        @media (max-width: 480px) {
+        /* Tablet */
+        @media (min-width: 481px) and (max-width: 768px) {
             body {
-                padding: 12px 8px;
+                padding: 18px 12px;
             }
 
             .page {
-                padding: 20px 12px 12px;
-                border-width: 3px;
+                max-width: 650px;
+                padding: 20px 24px 12px;
             }
 
             .header h1 {
-                font-size: 21px;
+                font-size: 24px;
+            }
+
+            .student-details {
+                font-size: 16px;
+            }
+        }
+
+        /* Mobile responsive */
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 10px 8px;
+            }
+
+            .page {
+                width: 100%;
+                max-width: none;
+                margin: 0 auto;
+                padding: 18px 12px 12px;
+                border-width: 3px;
+            }
+
+            .demo {
+                font-size: 10px;
+                margin-bottom: 10px;
+            }
+
+            /* University logo */
+            .university-logo {
+                width: 60px;
+                height: 60px;
+                margin-bottom: 10px;
+            }
+
+            /* University name */
+            .header h1 {
+                font-size: 20px;
+                line-height: 1.35;
+                margin-bottom: 8px;
+            }
+
+            /* University description */
+            .university-note {
+                font-size: 11px;
+                line-height: 1.4;
+                white-space: normal;
+                overflow-wrap: break-word;
+            }
+
+            .header h3 {
+                font-size: 13px;
+                margin: 8px 0;
             }
 
             .header p {
+                font-size: 11px;
+                line-height: 1.4;
+                margin: 5px 0;
+            }
+
+            .header .centre {
+                font-size: 12px;
+            }
+
+            /* Student details */
+            .student-details {
+                width: 100%;
+                max-width: none;
+                margin: 25px auto 0;
+                font-size: 15px;
+                line-height: 1.5;
+            }
+
+            .detail-row {
+                grid-template-columns: 95px minmax(0, 1fr);
+                margin-bottom: 3px;
+            }
+
+            /* Verification icon */
+            .verification {
+                margin-top: 25px;
+            }
+
+            .verified-icon {
+                width: 65px;
+                height: 65px;
+            }
+
+            /* Original notice */
+            .notice {
+                font-size: 14px;
+                line-height: 1.5;
+                margin-top: 10px;
+            }
+        }
+
+        /* Very small phones */
+        @media screen and (max-width: 360px) {
+            .page {
+                padding: 16px 9px 10px;
+            }
+
+            .header h1 {
+                font-size: 18px;
+            }
+
+            .university-note {
                 font-size: 10px;
             }
 
             .student-details {
-                width: 100%;
                 font-size: 14px;
             }
 
             .detail-row {
-                grid-template-columns: 90px 1fr;
+                grid-template-columns: 85px minmax(0, 1fr);
             }
 
             .notice {
@@ -151,53 +275,78 @@
 
     <div class="page">
 
-
+    
 
         <header class="header">
 
             <!-- University logo PNG -->
-            <img src="logo-svsu.png" alt="University Logo" class="university-logo">
+            <img
+                src="logo-svsu.png"
+                alt="University Logo"
+                class="university-logo"
+            >
 
             <h1>
                 SWAMI VIVEKANAND SUBHARTI<br>
                 UNIVERSITY
             </h1>
 
-            <p>
+            <p class="university-note">
                 (A University Under Section 2(f) of the UGC Act, 1956 Established by U.P. Govt. under Act No. 29 of 2008)
             </p>
 
-            <h3>MEERUT - 250005 (U.P.) INDIA</h3>
+            <h3>
+                MEERUT - 250005 (U.P.) INDIA
+            </h3>
 
             <p class="centre">
                 Centre for Distance and Online Education
             </p>
 
-            <p>(Approved by DEB of UGC)</p>
+            <p>
+                (Approved by DEB of UGC)
+            </p>
 
         </header>
 
-        <!-- Sample student details -->
+        <!-- Original student details -->
         <section class="student-details">
 
             <div class="detail-row">
-                <span class="detail-label">Enrollment No</span>
-                <span class="detail-value">:CR2601200253972</span>
-            </div>
+                <span class="detail-label">
+                    Enrollment No
+                </span>
 
-            <div class="detail-row">
-                <span class="detail-label">Student Name</span>
-                <span class="detail-value">:PRABHAKAR SHARMA
+                <span class="detail-value">
+                    :CR2601200253972
                 </span>
             </div>
 
             <div class="detail-row">
-                <span class="detail-label">Father Name</span>
-                <span class="detail-value">:RAM NARAYAN SHARMA</span>
+                <span class="detail-label">
+                    Student Name
+                </span>
+
+                <span class="detail-value">
+                    :PRABHAKAR SHARMA
+                </span>
             </div>
 
             <div class="detail-row">
-                <span class="detail-label">Course</span>
+                <span class="detail-label">
+                    Father Name
+                </span>
+
+                <span class="detail-value">
+                    :RAM NARAYAN SHARMA
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">
+                    Course
+                </span>
+
                 <span class="detail-value">
                     :BACHELOR OF ARTS (ENGLISH, HINDI, POLITICAL SCIENCE)
                 </span>
@@ -208,14 +357,17 @@
         <!-- Verification PNG icon -->
         <div class="verification">
 
-            <img src="Verified.png" alt="Demo Verification Icon" class="verified-icon">
+            <img
+                src="Verified.png"
+                alt="Verification Icon"
+                class="verified-icon"
+            >
 
         </div>
 
+        <!-- Original notice -->
         <div class="notice">
             (Student can check their result through student portal by using our official website www.subhartidde.com)
-
-
         </div>
 
     </div>
