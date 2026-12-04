@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            background: #fff;
+            color: #222;
+            font-family: Arial, sans-serif;
+        }
+
+        .page {
+            width: 100%;
+            max-width: 520px;
+            margin: 0 auto;
+            padding: 18px 22px 10px;
+            border: 4px dashed #34383b;
+        }
+
+        .demo {
+            text-align: center;
+            font-size: 10px;
+            color: #777;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        /* University logo */
+        .university-logo {
+            display: block;
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            margin: 0 auto 12px;
+        }
+
+        .header {
+            text-align: center;
+            font-family: "Times New Roman", serif;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            line-height: 1.45;
+            margin: 0 0 8px;
+        }
+
+        .header p {
+            font-size: 11px;
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        .header h3 {
+            font-size: 13px;
+            margin: 8px 0;
+        }
+
+        .header .centre {
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Student details */
+        .student-details {
+            width: 88%;
+            max-width: 350px;
+            margin: 27px auto 0;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .detail-row {
+            display: grid;
+            grid-template-columns: 95px 1fr;
+            margin-bottom: 2px;
+        }
+
+        .detail-label,
+        .detail-value {
+            overflow-wrap: anywhere;
+        }
+
+        /* Verification PNG */
+        .verification {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .verified-icon {
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+            display: inline-block;
+        }
+
+        .notice {
+            text-align: center;
+            font-family: "Times New Roman", serif;
+            font-size: 15px;
+            line-height: 1.5;
+            margin-top: 8px;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 12px 8px;
+            }
+
+            .page {
+                padding: 20px 12px 12px;
+                border-width: 3px;
+            }
+
+            .header h1 {
+                font-size: 21px;
+            }
+
+            .header p {
+                font-size: 10px;
+            }
+
+            .student-details {
+                width: 100%;
+                font-size: 14px;
+            }
+
+            .detail-row {
+                grid-template-columns: 90px 1fr;
+            }
+
+            .notice {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+
+
+        <header class="header">
+
+            <!-- University logo PNG -->
+            <img src="logo-svsu.png" alt="University Logo" class="university-logo">
+
+            <h1>
+                SWAMI VIVEKANAND SUBHARTI<br>
+                UNIVERSITY
+            </h1>
+
+            <p>
+                (A University Under Section 2(f) of the UGC Act, 1956 Established by U.P. Govt. under Act No. 29 of
+                2008)
+            </p>
+
+            <h3>MEERUT - 250005 (U.P.) INDIA</h3>
+
+            <p class="centre">
+                Centre for Distance and Online Education
+            </p>
+
+            <p>(Approved by DEB of UGC)</p>
+
+        </header>
+
+        <!-- Sample student details -->
+        <section class="student-details">
+
+            <div class="detail-row">
+                <span class="detail-label">Enrollment No</span>
+                <span class="detail-value">:CR2601200253972</span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Student Name</span>
+                <span class="detail-value">:PRABHAKAR SHARMA
+                </span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Father Name</span>
+                <span class="detail-value">:RAM NARAYAN SHARMA</span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Course</span>
+                <span class="detail-value">
+                    :BACHELOR OF ARTS (ENGLISH, HINDI, POLITICAL SCIENCE)
+                </span>
+            </div>
+
+        </section>
+
+        <!-- Verification PNG icon -->
+        <div class="verification">
+
+            <img src="Verified.png" alt="Demo Verification Icon" class="verified-icon">
+
+        </div>
+
+        <div class="notice">
+            (Student can check their result through student portal by using our official website www.subhartidde.com)
+
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
